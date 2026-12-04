@@ -18,7 +18,7 @@ body[data-scene=platform] #world:not([data-ready]) canvas{opacity:0}
 <script>
 const el=id=>document.getElementById(id), body=document.body;
 let world,transition=false,held=false,holdStart=0;
-new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))).then(()=>import('./assets/journey-views.js')).then(({createWorld})=>{
+new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))).then(()=>import('./assets/journey-spin.js')).then(({createWorld})=>{
   world=createWorld(el('world'));body.classList.add('live');
   if(body.dataset.scene!=='platform')world.cabin();
   if(body.dataset.scene==='exterior')world.setView(true);
