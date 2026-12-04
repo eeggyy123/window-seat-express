@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#302b44"><link rel="icon" href="data:,"><title>晓妍的生日专列 · 海原电铁</title><link rel="stylesheet" href="style.css"><script defer src="assets/journey.js"></script></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#302b44"><link rel="icon" href="data:,"><title>晓妍的生日专列 · 海原电铁</title><link rel="preload" href="assets/music-v2.js" as="script"><link rel="preload" href="assets/window-seat.webp" as="image"><link rel="preload" href="assets/cake.glb" as="fetch" crossorigin><link rel="stylesheet" href="style.css?v=2"></head>
 <body data-scene="platform">
 <div id="world" aria-hidden="true"></div><div class="shade"></div><div id="curtain"></div>
-<header><div class="brand"><span class="railmark" aria-hidden="true">〰</span><div>海原电铁<small>UMIHARA RAILWAY</small></div></div><button id="sound" aria-pressed="false"><i aria-hidden="true">♫</i> <span>开启声音</span></button></header>
+<header><div class="brand"><span class="railmark" aria-hidden="true">〰</span><div>海原电铁<small>UMIHARA RAILWAY</small></div></div><button id="sound" aria-pressed="false"><i aria-hidden="true">♫</i> <span>开启声音</span></button></header><script src="assets/music-v2.js"></script>
 <main>
 <section id="platform"><p class="kicker"><b></b> BIRTHDAY EXPRESS</p><h1>晓妍，<br>给你留了<br><em>靠窗的位置。</em></h1>
 <button class="ticket" id="board"><span class="ticketmain"><small>生日特别乘车券</small><strong>李晓妍 <i>·</i> 窗边席</strong><span>暮色站台 <i>⟶</i> 生日车厢</span></span><span class="stub"><small>LXY</small><b>登车 →</b><i></i></span></button></section>
 <section id="cabin" hidden><p class="kicker"><b></b> HAPPY BIRTHDAY</p><h2 tabindex="-1">晓妍，生日快乐。</h2><p>拖动蛋糕，看看为你点亮的烛光。</p><button class="action" id="wish">按住许愿，松手吹熄</button></section>
 <section id="letter" hidden><article><small>海原电铁　／　乘车券背面</small><h2 tabindex="-1">晓妍，生日快乐。</h2><p>愿新的一岁，你总有喜欢的风景，也总有人给你留一个靠窗的位置。</p><div class="post">✧ <i>Happy birthday, Xiaoyan</i></div></article><button class="action" id="again">再坐一趟 ↻</button></section>
 </main><footer><span id="station">暮色站台</span><span class="route" aria-hidden="true"><i></i><i></i><i></i></span><span id="destination">生日车厢</span></footer><div class="sr" role="status" id="status"></div>
-</body></html>
+<script src="assets/boarding.js"></script></body></html>
